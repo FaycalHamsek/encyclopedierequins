@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Grand Requin Blanc | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER */
+        header { text-align: center; padding: 50px 0 20px; }
+.logo {
+                    font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+                    font-size: 3.5rem;
+                    font-weight: 900; 
+                    letter-spacing: -3px; 
+                    margin-bottom: 30px;
+                    text-transform: uppercase;
+                }        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === ARTICLE HEADER === */
+        .article-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+        .article-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .article-title {
+            font-family: var(--font-serif);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .article-meta {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #555;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            display: inline-block;
+            padding: 15px 30px;
+        }
+
+        /* === ARTICLE CONTENT === */
+        .hero-image {
+            width: 100%;
+            height: 70vh;
+            margin-bottom: 60px;
+        }
+        .article-body {
+            max-width: 700px; /* Colonne étroite pour le style éditorial */
+            margin: 0 auto 100px;
+            font-size: 1.15rem;
+            color: #222;
+        }
+        .article-body p {
+            margin-bottom: 30px;
+        }
+        .article-body h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin: 50px 0 25px;
+            font-weight: 400;
+        }
+        
+        /* Citation style éditorial / Magazine */
+        blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.3;
+            text-align: center;
+            margin: 60px -100px; /* Dépasse sur les côtés */
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .article-body img {
+            margin: 50px -100px; /* Dépasse du texte pour créer du dynamisme */
+            width: calc(100% + 200px);
+            max-width: none;
+        }
+        .caption {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            text-align: right;
+            margin-top: -40px;
+            margin-bottom: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .article-title { font-size: 3rem; }
+            blockquote { margin: 40px 0; font-size: 1.8rem; }
+            .article-body img { margin: 40px 0; width: 100%; }
+            .article-body { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <article>
+            <div class="article-header">
+                <span class="article-tag">Fiche Espèce • Lamniformes</span>
+                <h1 class="article-title">Le Grand Requin Blanc</h1>
+                <div class="article-meta">
+                    Par HAMSEK Fayçal | Temps de lecture : 8 min
+                </div>
+            </div>
+
+            <img src="https://static.nationalgeographic.fr/files/styles/image_3200/public/predateur11.webp?w=1600&h=900" alt="Grand Requin Blanc de face" class="hero-image">
+
+            <div class="article-body">
+                <p>Le <strong>Carcharodon carcharias</strong>, plus connu sous le nom de grand requin blanc, est sans doute l'animal marin le plus célèbre et le plus incompris de notre époque. Loin de la machine à tuer décrite par la culture populaire, il s'agit d'un prédateur apex d'une complexité biologique fascinante.</p>
+
+                <h2>Une physiologie adaptée à l'extrême</h2>
+                <p>Contrairement à la majorité des poissons, le grand requin blanc possède la capacité de maintenir la température de son corps supérieure à celle de l'eau environnante grâce à un système circulatoire particulier appelé <em>rete mirabile</em> (réseau admirable). Cette endothermie régionale lui permet d'avoir des muscles plus réactifs et un cerveau plus vif dans les eaux glacées.</p>
+
+                <blockquote>
+                    "Si vous voulez voir l'évolution parfaite à l'œuvre, regardez un requin blanc nager. Il n'a pratiquement pas changé depuis des millions d'années, car il n'en a pas besoin."
+                </blockquote>
+
+                <p>Son sens le plus redoutable n'est peut-être pas son odorat, mais sa capacité à détecter les champs électromagnétiques. Grâce aux ampoules de Lorenzini situées sur son museau, il peut percevoir les battements de cœur d'une proie cachée sous le sable.</p>
+
+                <img src="https://sharks-mission.fr/wp-content/uploads/2019/11/requin-d-oeil-vert-31432676.jpg" alt="Détail œil requin">
+                <div class="caption">Photo : sharks-mission</div>
+
+                <h2>Le Mythe des "Mangeurs d'hommes"</h2>
+                <p>Les morsures sur les humains sont extrêmement rares et relèvent dans l'immense majorité des cas de la morsure exploratoire. Dépourvu de mains, le requin utilise sa mâchoire pour "toucher" et identifier un objet inconnu. La chair humaine, trop peu riche en graisse, ne fait pas partie de son régime alimentaire naturel, composé principalement de pinnipèdes (phoques, otaries).</p>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

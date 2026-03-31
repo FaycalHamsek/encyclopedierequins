@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espèces | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE (Identique à l'accueil) === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.5; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER */
+        header { text-align: center; padding: 50px 0 20px; }
+        .logo {
+                    font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+                    font-size: 3.5rem;
+                    font-weight: 900; 
+                    letter-spacing: -3px; 
+                    margin-bottom: 30px;
+                    text-transform: uppercase;
+                }
+        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 50px; }
+        .nav-links { display: flex; justify-content: center; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === PAGE HEADER & FILTERS === */
+        .page-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .page-header h1 {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        /* Modification : on utilise des boutons pour le JS */
+        .filters button {
+            background: none;
+            border: none;
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 5px 10px;
+            border-bottom: 2px solid transparent;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+        .filters button:hover {
+            opacity: 0.6;
+        }
+        .filters button.active {
+            border-bottom: 2px solid var(--text-color);
+            font-weight: bold;
+            opacity: 1;
+        }
+
+        /* === GRID === */
+        .species-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 100px;
+        }
+        .species-card {
+            text-align: center;
+            transition: opacity 0.4s ease; /* Animation fluide pour le filtre */
+        }
+        .species-card img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            margin-bottom: 15px;
+            background: #f4f4f4;
+        }
+        .species-card .family {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #666;
+            margin-bottom: 5px;
+            display: block;
+        }
+        .species-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 400;
+        }
+
+        /* Classe utilitaire ajoutée par le JS pour cacher les cartes */
+        .hidden {
+            display: none !important;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) { .species-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 768px) { .species-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 480px) { .species-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="page-header">
+                <h1>L'Index des Espèces</h1>
+                
+                <div class="filters">
+                    <button class="active" data-filter="tous">Tous</button>
+                    <button data-filter="pelagique">Pélagiques</button>
+                    <button data-filter="benthique">Benthiques</button>
+                    <button data-filter="recifal">Récifaux</button>
+                    <button data-filter="profondes">Eaux profondes</button>
+                </div>
+            </div>
+
+            <div class="species-grid" id="grid">
+                
+                <a href="article_requinblanc.html" class="species-card" data-category="pelagique">
+                    <img src="https://static.nationalgeographic.fr/files/styles/image_3200/public/lacontreilluminationtechniquedecamouflagedugrandrequinblanc.JPG?w=1920&h=1080" alt="Grand Requin Blanc">
+                    <span class="family">Lamnidae • Pélagique</span>
+                    <h3>Grand Requin Blanc</h3>
+                </a>
+                
+                <a href="requin_marteau.html" class="species-card" data-category="pelagique">
+                    <img src="https://www.auxbulles.com/img/requin-marteau-halicorne-sphyrna-lewini-03.jpg" alt="Requin Marteau">
+                    <span class="family">Sphyrnidae • Pélagique</span>
+                    <h3>Requin Marteau Halicorne</h3>
+                </a>
+                
+                <a href="requin_baleine.html" class="species-card" data-category="pelagique">
+                    <img src="https://s2.best-wallpaper.net/wallpaper/2880x1800/1905/Whale-shark-fish-sea-underwater_2880x1800.jpg" alt="Requin Baleine">
+                    <span class="family">Rhincodontidae • Pélagique</span>
+                    <h3>Requin Baleine</h3>
+                </a>
+                
+                <a href="requin_tigre.html" class="species-card" data-category="recifal">
+                    <img src="https://di262mgurvkjm.cloudfront.net/e044f972-7ea7-406b-be12-b04830e83fe8/2022_10_BARATHIEU_MAYOTTE_8467_wqxga.jpg" alt="Requin Tigre">
+                    <span class="family">Carcharhinidae • Récifal</span>
+                    <h3>Requin Tigre</h3>
+                </a>
+
+                <a href="requin_nourrice.html" class="species-card" data-category="benthique">
+                    <img src="https://animauxmarins.fr/wp-content/uploads/2023/02/requin-nourrice-ginglymostoma-cirratum.jpg" alt="Requin Nourrice">
+                    <span class="family">Ginglymostomatidae • Benthique</span>
+                    <h3>Requin Nourrice</h3>
+                </a>
+                
+                <a href="requin_groendland.html" class="species-card" data-category="profondes">
+                    <img src="https://www.letribunaldunet.fr/wp-content/uploads/2026/02/requin-du-groenland-1530x1030-1.jpg" alt="Requin du Groenland">
+                    <span class="family">Somniosidae • Eaux profondes</span>
+                    <h3>Requin du Groenland</h3>
+                </a>
+
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filters button');
+            const speciesCards = document.querySelectorAll('.species-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Retirer l'état actif de tous les boutons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Ajouter l'état actif au bouton cliqué
+                    button.classList.add('active');
+                    
+                    // Récupérer la valeur du filtre
+                    const filterValue = button.getAttribute('data-filter');
+
+                    // Filtrer les cartes
+                    speciesCards.forEach(card => {
+                        if (filterValue === 'tous' || card.getAttribute('data-category') === filterValue) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

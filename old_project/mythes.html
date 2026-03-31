@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mythes & Réalités | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; overflow-x: hidden; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER & LOGO */
+        header { text-align: center; padding: 50px 0 20px; }
+        .logo { 
+            font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -3px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            display: inline-block;
+            transform: scaleX(1.3);
+        }
+        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === ARTICLE HEADER === */
+        .article-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+        .article-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .article-title {
+            font-family: var(--font-serif);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .article-meta {
+            font-size: 1.1rem;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* === ARTICLE CONTENT === */
+        .hero-image {
+            width: 100%;
+            height: 60vh;
+            margin-bottom: 60px;
+            filter: contrast(1.1);
+        }
+        .article-body {
+            max-width: 700px; /* Colonne étroite pour le style éditorial */
+            margin: 0 auto 100px;
+            font-size: 1.15rem;
+            color: #222;
+        }
+        .article-body p {
+            margin-bottom: 30px;
+        }
+        .article-body h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin: 60px 0 20px;
+            font-weight: 400;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+        .myth-statement {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            color: #d93025;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        /* Citation style éditorial / Magazine */
+        blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.3;
+            text-align: center;
+            margin: 60px -100px; /* Dépasse sur les côtés */
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .article-body img {
+            margin: 50px -100px; /* Dépasse du texte pour créer du dynamisme */
+            width: calc(100% + 200px);
+            max-width: none;
+        }
+        .caption {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            text-align: right;
+            margin-top: -40px;
+            margin-bottom: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .article-title { font-size: 3rem; }
+            .logo { transform: scaleX(1.1); font-size: 2.5rem; letter-spacing: -1px; }
+            blockquote { margin: 40px 0; font-size: 1.8rem; }
+            .article-body img { margin: 40px 0; width: 100%; }
+            .article-body { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                    <li><a href="mythes.html">Mythes</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <article>
+            <div class="article-header">
+                <span class="article-tag">Démystification</span>
+                <h1 class="article-title">Anatomie d'une Peur</h1>
+                <p class="article-meta">
+                    Depuis la sortie des "Dents de la Mer" en 1975, les requins sont victimes de la pire campagne de relations publiques de l'histoire animale. Il est temps de rétablir la vérité.
+                </p>
+            </div>
+
+            <img src="https://www.wwf.fr/sites/default/files/styles/page_cover_large_16_9/public/2017-06/331873.jpg?h=d3e9a59c&itok=rHgxE0JE" alt="Silhouette menaçante d'un requin sous l'eau" class="hero-image">
+
+            <div class="article-body">
+                <p>La culture populaire adore les monstres. Et pour incarner ce rôle, le grand écran a choisi le requin : silencieux, doté de dents acérées et évoluant dans un milieu où l'humain est intrinsèquement vulnérable. Pourtant, la science et les statistiques dressent un portrait radicalement différent de ces animaux préhistoriques.</p>
+
+                <h2>
+                    <span class="myth-statement">Mythe N°1</span>
+                    Les requins sont des mangeurs d'hommes
+                </h2>
+                <p>C'est sans doute le mythe le plus tenace. La réalité est que nous ne faisons tout simplement pas partie du menu naturel des requins. La chair humaine est beaucoup trop osseuse et ne contient pas la couche de graisse riche en calories (le lard) dont les grands prédateurs marins, comme le grand requin blanc, ont besoin pour maintenir leur température corporelle et leur énergie.</p>
+                
+                <p>La grande majorité des morsures enregistrées sont des <strong>morsures exploratoires</strong>. Dépourvu de mains, un requin utilise sa mâchoire, riche en terminaisons nerveuses, pour "palper" un objet inconnu (une planche de surf, un nageur). Dès qu'il réalise son erreur, il relâche généralement sa prise. Pour mettre les choses en perspective, vous avez statistiquement plus de chances de mourir foudroyé, tué par un distributeur automatique qui vous tombe dessus, ou en prenant un selfie, que d'être tué par un requin.</p>
+
+                <blockquote>
+                    "En moyenne, les requins tuent moins de 10 personnes par an dans le monde. En retour, nous tuons plus de 11 000 requins... par heure."
+                </blockquote>
+
+                <h2>
+                    <span class="myth-statement">Mythe N°2</span>
+                    S'ils arrêtent de nager, ils meurent
+                </h2>
+                <p>Ce mythe n'est que partiellement vrai. Il s'applique à certaines espèces pélagiques, comme le requin mako ou le grand requin blanc, qui pratiquent la <em>ventilation par choc</em> : ils doivent continuellement avancer, la gueule ouverte, pour forcer l'eau riche en oxygène à traverser leurs branchies.</p>
+                <p>Cependant, une grande majorité des requins, en particulier les espèces benthiques (qui vivent sur le fond) comme le requin nourrice ou le requin dormeur cornu, utilisent le <strong>pompage buccal</strong>. Grâce à des muscles puissants situés dans leurs joues, ils peuvent aspirer l'eau et la faire passer sur leurs branchies tout en restant parfaitement immobiles sur le sable.</p>
+
+                <img src="https://images.rtl.fr/~c/2000v2000/rtl/www/1284877-pierrickseyblad-endort-un-requin-tigre.jpg" alt="Plongeur observant un requin calmement">
+                <div class="caption">Photo : Ocean Explorers / Coexistence pacifique</div>
+
+                <h2>
+                    <span class="myth-statement">Mythe N°3</span>
+                    Les requins ne peuvent pas avoir de cancer
+                </h2>
+                <p>C'est l'un des mythes les plus destructeurs de l'histoire moderne. Popularisée dans les années 1990 par des pseudo-scientifiques (et notamment par un livre tristement célèbre intitulé <em>Les requins ne font pas de cancer</em>), cette idée a donné naissance à une industrie massive et mortelle : la vente de pilules de cartilage de requin, censées guérir les tumeurs humaines.</p>
+                
+                <p><strong>C'est faux.</strong> Les scientifiques ont documenté de nombreux cas de tumeurs bénignes et malignes (cancers) chez des dizaines d'espèces de requins, y compris des chondromes (cancers du cartilage lui-même). Non seulement le cartilage de requin ne guérit pas le cancer humain, mais ce mythe est responsable du massacre de millions de requins chaque année pour approvisionner le marché des "médecines" alternatives.</p>
+
+                <p>Démystifier les requins n'est pas seulement une question de justesse scientifique, c'est une nécessité absolue pour leur survie. On ne protège que ce que l'on comprend, et il est grand temps de remplacer la peur par le respect.</p>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

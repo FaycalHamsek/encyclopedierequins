@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Lecture | SQUALUS95</title>
+    <style>
+        /* === STYLE ÉDITORIAL SQUALUS95 === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; overflow-x: hidden; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.5s ease; }
+        a:hover { opacity: 0.5; }
+        
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER & NAVIGATION */
+        header { text-align: center; padding: 50px 0 20px; }
+        .logo { 
+            font-family: 'Druk Wide', 'Arial Black', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            display: inline-block;
+            transform: scaleX(1.2);
+        }
+        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* TITRE DE PAGE */
+        .page-header { text-align: center; max-width: 900px; margin: 0 auto 80px; }
+        .tag { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; font-weight: bold; display: block; margin-bottom: 20px; color: #555; }
+        .page-title { font-family: var(--font-serif); font-size: 4.5rem; line-height: 1.1; font-weight: 400; margin-bottom: 30px; }
+
+        /* GRID CONFIGURATION */
+        .category-section { margin-bottom: 100px; }
+        .section-title { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 400; border-bottom: 1px solid var(--border-color); padding-bottom: 15px; margin-bottom: 50px; }
+
+        .book-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 70px 40px; }
+        .book-card { display: flex; flex-direction: column; }
+        .book-author { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.2px; font-weight: bold; color: #888; margin-bottom: 10px; }
+        .book-card h3 { font-family: var(--font-serif); font-size: 1.6rem; line-height: 1.2; margin-bottom: 15px; font-weight: 400; }
+        .book-card p { font-size: 0.95rem; color: #333; margin-bottom: 25px; flex-grow: 1; }
+        
+        /* BOUTON STYLE MAGAZINE */
+        .book-link { 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            font-weight: bold; 
+            border: 1px solid #000;
+            padding: 12px 20px;
+            text-align: center;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        .book-link:hover { background: #000; color: #fff; opacity: 1; }
+
+        /* FOOTER */
+        footer { border-top: 1px solid var(--border-color); padding: 80px 0; text-align: center; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; }
+
+        /* RESPONSIVE */
+        @media (max-width: 1024px) { .book-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 768px) { 
+            .book-grid { grid-template-columns: 1fr; } 
+            .page-title { font-size: 3.2rem; }
+            .logo { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                    <li><a href="mythes.html">Mythes</a></li>
+                    <li><a href="podcast.html">Podcast</a></li>
+                    <li><a href="club_de_lecture.html" style="border-bottom: 2px solid #000;">Club de Lecture</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="page-header">
+                <span class="tag">The Reading List</span>
+                <h1 class="page-title">SQUALUS95 Library</h1>
+                <p>Neuf ouvrages essentiels sélectionnés par la rédaction pour approfondir votre connaissance du monde sous-marin.</p>
+            </div>
+
+            <section class="category-section">
+                <h2 class="section-title">Anatomie & Prédateurs</h2>
+                <div class="book-grid">
+                    <article class="book-card">
+                        <span class="book-author">Tom Jackson</span>
+                        <h3>Requins et prédateurs des profondeurs</h3>
+                        <p>Une immersion technique dans l'arsenal biologique des prédateurs les plus redoutables de l'océan.</p>
+                        <a href="https://www.fnac.com/a18294014/Tom-Jackson-Requins-et-autres-predateurs-des-profondeurs" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">Collectif - Little Urban</span>
+                        <h3>Le livre extraordinaire des requins</h3>
+                        <p>Un format géant pour admirer les détails anatomiques des squales comme vous ne les avez jamais vus.</p>
+                        <a href="https://www.little-urban.fr/produit/le-livre-extraordinaire-des-requins/" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">Alessandro de Maddalena</span>
+                        <h3>Requins : Les Parfaits Chasseurs</h3>
+                        <p>Une analyse comportementale poussée par l'un des plus grands experts mondiaux du requin blanc.</p>
+                        <a href="https://www.fnac.com/a2827813/Alessandro-de-Maddalena-Requins-Les-Parfaits-Chasseurs" class="book-link" target="_blank">Consulter</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="category-section">
+                <h2 class="section-title">Immersion & Interaction</h2>
+                <div class="book-grid">
+                    <article class="book-card">
+                        <span class="book-author">Erich Ritter</span>
+                        <h3>Requins : Guide de l'interaction</h3>
+                        <p>Le manuel ultime pour comprendre le langage corporel des requins et interagir avec eux en toute sécurité.</p>
+                        <a href="https://www.scubazar.fr/autour-du-plongeur/librairie/biologie-marine/requins-guide-de-l-interaction.html" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">Collectif</span>
+                        <h3>Abysses : L'ultime frontière</h3>
+                        <p>Une plongée éclairante dans les grands fonds, là où la lumière ne pénètre jamais et où la vie défie la logique.</p>
+                        <a href="https://www.sciencesetavenir.fr/decouvrir/livres/livre-abysses-l-ultime-frontiere-une-plongee-eclairante-dans-les-grands-fonds-marins_173968" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">Ouvrage Collectif</span>
+                        <h3>Océans : L'Écosystème</h3>
+                        <p>Une vision globale sur les interactions biologiques complexes qui régissent nos océans.</p>
+                        <a href="https://www.librairie-permaculturelle.fr/ecosystemes-ecologie/2543-livre-oceans-ouvrage-collectif.html" class="book-link" target="_blank">Consulter</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="category-section">
+                <h2 class="section-title">Photographie & Engagement</h2>
+                <div class="book-grid">
+                    <article class="book-card">
+                        <span class="book-author">Michael Muller</span>
+                        <h3>Requins : Rencontre avec le prédateur</h3>
+                        <p>Le photographe Michael Muller repousse les limites de la photographie sous-marine avec des clichés studio en plein océan.</p>
+                        <a href="https://www.taschen.com/fr/books/photography/03162/michael-muller-requins-rencontre-avec-le-predateur-menace-des-oceans/" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">P. Cousteau & K. Mandoske</span>
+                        <h3>Sauvons Nos Océans</h3>
+                        <p>Un plaidoyer nécessaire et des solutions concrètes pour préserver l'avenir du monde marin.</p>
+                        <a href="https://www.amazon.fr/Sauvons-Nos-Oc%C3%A9ans-Cousteau-Mandoske/dp/2809828946" class="book-link" target="_blank">Consulter</a>
+                    </article>
+
+                    <article class="book-card">
+                        <span class="book-author">Leduc Éditions</span>
+                        <h3>Océans : Face à Face</h3>
+                        <p>Un recueil de rencontres intimes avec la faune marine, capturées par les meilleurs photographes contemporains.</p>
+                        <a href="https://www.editionsleduc.com/produit/2639/9791028522728/oceans-face-a-face" class="book-link" target="_blank">Consulter</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>SQUALUS95 — Plateforme Éditoriale — Copyright 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

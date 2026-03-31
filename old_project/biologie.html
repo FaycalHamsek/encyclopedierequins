@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biologie & Anatomie | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER */
+        header { text-align: center; padding: 50px 0 20px; }
+.logo {
+                    font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+                    font-size: 3.5rem;
+                    font-weight: 900; 
+                    letter-spacing: -3px; 
+                    margin-bottom: 30px;
+                    text-transform: uppercase;
+                }        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === ARTICLE HEADER === */
+        .article-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+        .article-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .article-title {
+            font-family: var(--font-serif);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .article-meta {
+            font-size: 1.1rem;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* === ARTICLE CONTENT === */
+        .hero-image {
+            width: 100%;
+            height: 60vh;
+            margin-bottom: 60px;
+            background-color: #eee;
+        }
+        .article-body {
+            max-width: 700px; /* Colonne étroite éditoriale */
+            margin: 0 auto 100px;
+            font-size: 1.15rem;
+            color: #222;
+        }
+        .article-body p {
+            margin-bottom: 30px;
+        }
+        .article-body h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin: 50px 0 25px;
+            font-weight: 400;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+        
+        /* Citation style éditorial / Magazine */
+        blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.3;
+            text-align: center;
+            margin: 60px -100px; /* Dépasse sur les côtés */
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .article-body img {
+            margin: 50px -100px; /* Dépasse du texte */
+            width: calc(100% + 200px);
+            max-width: none;
+        }
+        .caption {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            text-align: right;
+            margin-top: -40px;
+            margin-bottom: 50px;
+        }
+
+        /* Liste de définition pour l'anatomie */
+        dl {
+            margin-bottom: 30px;
+        }
+        dt {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 5px;
+        }
+        dd {
+            margin-left: 0;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .article-title { font-size: 3rem; }
+            blockquote { margin: 40px 0; font-size: 1.8rem; }
+            .article-body img { margin: 40px 0; width: 100%; }
+            .article-body { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <article>
+            <div class="article-header">
+                <span class="article-tag">Dossier Scientifique</span>
+                <h1 class="article-title">L'Ingénierie Parfaite</h1>
+                <p class="article-meta">
+                    Plongée au cœur de l'anatomie des élasmobranches. Découvrez comment 400 millions d'années d'évolution ont façonné les prédateurs les plus sophistiqués de l'océan.
+                </p>
+            </div>
+
+            <img src="https://apexpredators.com/wp-content/uploads/2025/01/Apex-shark-expeditions-shark-facts-blue-shark.jpg" alt="Détail de la peau et de l'œil d'un requin" class="hero-image">
+
+            <div class="article-body">
+                <p>Contrairement à la grande majorité des poissons que nous connaissons (les poissons osseux ou ostéichthyens), les requins appartiennent à la classe des <strong>chondrichthyens</strong>. Ce terme complexe désigne une réalité anatomique fascinante : leur squelette est entièrement composé de cartilage.</p>
+
+                <h2>Le Squelette Cartilagineux</h2>
+                <p>Le cartilage est le même tissu souple que l'on retrouve dans nos oreilles ou le bout de notre nez. Chez le requin, ce squelette cartilagineux présente deux avantages majeurs pour la survie en milieu marin :</p>
+                <dl>
+                    <dt>La légèreté</dt>
+                    <dd>Le cartilage est environ deux fois moins dense que l'os. Les requins ne possédant pas de vessie natatoire (l'organe qui permet aux autres poissons de flotter), un squelette léger est vital pour ne pas couler à pic.</dd>
+                    
+                    <dt>La flexibilité</dt>
+                    <dd>Il offre une souplesse exceptionnelle, permettant aux requins de faire des virages très serrés à grande vitesse, un atout indéniable pour la chasse.</dd>
+                </dl>
+
+                <blockquote>
+                    "Les requins ne sont pas des fossiles vivants. Ce sont des chefs-d'œuvre de l'adaptation, constamment affinés par la sélection naturelle."
+                </blockquote>
+
+                <h2>L'Armure Hydrodynamique : Les Denticules</h2>
+                <p>Si vous caressez un requin de la tête vers la queue, sa peau vous semblera lisse. Mais dans le sens inverse, elle est aussi rugueuse que du papier de verre. Cette texture est due à des milliers d'écailles placoïdes appelées <strong>denticules cutanés</strong>.</p>
+                <p>Ces minuscules structures en forme de dents (elles possèdent de l'émail et de la dentine) s'emboîtent parfaitement. Elles réduisent drastiquement la traînée dans l'eau en créant des micro-tourbillons, permettant au requin de nager plus vite et de manière totalement silencieuse. Cette texture est si efficace qu'elle a inspiré la création de combinaisons de natation pour les athlètes olympiques.</p>
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Grey_nurse_shark.jpg" alt="Gros plan sur les branchies d'un requin">
+                <div class="caption">Fentes branchiales - Photo : Biologie Marine Magazine</div>
+
+                <h2>Le Sixième Sens : L'Électroréception</h2>
+                <p>Outre une vue excellente (adaptée à la faible luminosité), une ouïe fine et un odorat légendaire, les requins possèdent des sens qui nous sont totalement étrangers.</p>
+                
+                <dl>
+                    <dt>Les Ampoules de Lorenzini</dt>
+                    <dd>Ce sont de petits pores remplis de gelée situés sur le museau et la tête du requin. Ils fonctionnent comme des détecteurs de champs électromagnétiques. Le moindre mouvement musculaire d'un poisson caché sous le sable émet un micro-courant électrique que le requin peut capter, rendant le camouflage de ses proies inutile.</dd>
+
+                    <dt>La Ligne Latérale</dt>
+                    <dd>Ce canal sensoriel parcourt les flancs du requin de la tête à la queue. Il est capable de détecter les plus infimes variations de pression et de vibrations dans l'eau. C'est ce qui permet à un requin de "sentir" un poisson blessé se débattre à des centaines de mètres de distance dans l'obscurité totale.</dd>
+                </dl>
+
+                <h2>Respiration et Flottabilité</h2>
+                <p>Pour respirer, l'eau doit constamment passer par leurs branchies (généralement au nombre de 5 à 7 fentes de chaque côté). C'est pourquoi de nombreuses espèces pélagiques, comme le grand requin blanc ou le requin mako, pratiquent la <em>ventilation par choc</em> : ils doivent nager en permanence, bouche entrouverte, pour ne pas s'asphyxier.</p>
+                <p>Pour compenser l'absence de vessie natatoire, les requins comptent sur leur énorme foie. Rempli de squalène (une huile très légère), le foie peut représenter jusqu'à 30% de la masse totale du requin, agissant comme une bouée interne naturelle.</p>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

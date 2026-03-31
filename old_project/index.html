@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQUALUS95 | L'Encyclopédie des Requins</title>
+    <style>
+        /* === VARIABLES & RESET === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-sans);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        a:hover {
+            opacity: 0.6;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* === HEADER & NAVIGATION === */
+        header {
+            text-align: center;
+            padding: 50px 0 20px;
+        }
+
+        .logo {
+            font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900; 
+            letter-spacing: -3px; 
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .nav-bar {
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 18px 0;
+            margin-bottom: 60px;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
+        /* === HERO SECTION === */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 80px;
+            align-items: center;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 600px;
+            background-color: #eaeaea;
+        }
+
+        .category-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .hero-content h1 {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* === EDITOR'S CHOICES (GRID) === */
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 400;
+        }
+
+        .section-header a {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .article-card img {
+            width: 100%;
+            height: 400px;
+            margin-bottom: 20px;
+        }
+
+        .article-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        .article-card p {
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        /* === NEWSLETTER SECTION === */
+        .newsletter {
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            padding: 80px 20px;
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .newsletter h2 {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .newsletter p {
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .newsletter-form {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            font-family: var(--font-sans);
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            padding: 15px 30px;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            border: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            letter-spacing: 1.5px;
+            font-family: var(--font-sans);
+            transition: background-color 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background-color: #ddd;
+        }
+
+        /* === FOOTER === */
+        footer {
+            border-top: 1px solid var(--border-color);
+            padding: 60px 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            font-size: 0.85rem;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            color: #555;
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 20px 0 40px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 900px) {
+            .hero { grid-template-columns: 1fr; }
+            .hero-img { height: 400px; }
+            .article-grid { grid-template-columns: 1fr; }
+            footer { grid-template-columns: 1fr 1fr; }
+            .nav-links { gap: 20px; }
+        }
+
+        @media (max-width: 600px) {
+            footer { grid-template-columns: 1fr; }
+            .newsletter-form { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">SQUALUS95</div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                    <li><a href="mythes.html">Mythes</a></li>
+                    <li><a href="podcast.html">Le Podcast</a></li>
+                    <li><a href="club_de_lecture.html">Club de Lecture</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <span class="category-tag">En Couverture</span>
+                    <h1>Le Grand Requin Blanc : Au-delà du Mythe</h1>
+                    <p>Prédateur ultime ou merveille de l'évolution mal comprise ? Plongez dans les eaux froides de l'Afrique du Sud pour découvrir la véritable nature du <em>Carcharodon carcharias</em>, loin des stéréotypes hollywoodiens.</p>
+                    <a href="article_requinblanc.html" style="text-decoration: underline; font-weight: bold; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Lire l'article complet</a>
+                </div>
+                <img src="https://animauxmarins.fr/wp-content/uploads/2022/04/nukumi-plus-grand-requin-blanc-atlantique-3.jpeg" alt="Grand Requin Blanc" class="hero-img">
+            </section>
+
+            <section>
+                <div class="section-header">
+                    <h2>Les Favoris de la Rédaction</h2>
+                    <a href="#">Voir toutes les histoires</a>
+                </div>
+                
+                <div class="article-grid">
+                    <article class="article-card">
+                        <img src="https://t3.ftcdn.net/jpg/02/79/26/72/360_F_279267214_vsuqEqRGOS91kSPjW5iu7ojVOuAZKBO6.jpg" alt="Requin Baleine">
+                        <span class="category-tag">Biologie</span>
+                        <h3>Le doux géant des océans profonds</h3>
+                        <p>Le requin-baleine se nourrit exclusivement de plancton. Voyage au cœur des migrations spectaculaires du plus grand poisson du monde.</p>
+                    </article>
+                    
+                    <article class="article-card">
+                        <img src="https://static.nationalgeographic.fr/files/styles/image_3200/public/nationalgeographic_2728256.webp?w=760&h=1140" alt="Requin Marteau">
+                        <span class="category-tag">Évolution</span>
+                        <h3>L'ingénierie sensorielle à son paroxysme</h3>
+                        <p>Pourquoi cette tête si étrange ? Découvrez comment le céphalofoil du requin-marteau en fait le détecteur électromagnétique le plus performant de la mer.</p>
+                    </article>
+
+                    <article class="article-card">
+                        <img src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?auto=format&fit=crop&w=800&q=80" alt="Océan">
+                        <span class="category-tag">Conservation</span>
+                        <h3>Protéger les nurseries côtières</h3>
+                        <p>La survie de nombreuses espèces se joue près de nos côtes. Pourquoi la protection des mangroves est vitale pour les requins citrons.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="newsletter">
+                <h2>Recevez le meilleur de l'Océan.</h2>
+                <p>Rejoignez notre communauté mondiale avec notre newsletter hebdomadaire gratuite. Des histoires fascinantes, de la science et de l'activisme marin, livrés directement dans votre boîte mail.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre adresse email..." required>
+                    <button type="submit">S'abonner</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-col">
+                <h4>Squalus95</h4>
+                <p style="color: #555;">La plateforme éditoriale dédiée à la démystification et à la beauté des squales.</p>
+            </div>
+            <div class="footer-col">
+            </div>
+            <div class="footer-col">
+                <h4>Ressources</h4>
+                <ul>
+                    <li><a href="https://uicn.fr/liste-rouge-requins-raies-chimeres/">La Liste Rouge (IUCN)</a></li>
+                    <li><a href="https://asso-apecs.org/nous-soutenir/faire-un-don/#:~:text=L'APECS%2C%20cr%C3%A9%C3%A9e%20en%201997,esp%C3%A8ces%20plus%20menac%C3%A9es%20que%20mena%C3%A7antes.">Faire un don</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+            </div>
+        </footer>
+        <div class="copyright">
+            <p>Copyright © Squalus95, 2026. Tous droits réservés. Inspiré par Service95.</p>
+        </div>
+    </div>
+
+</body>
+</html>

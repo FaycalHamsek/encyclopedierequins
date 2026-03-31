@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservation & Enjeux | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER */
+        header { text-align: center; padding: 50px 0 20px; }
+.logo {
+                    font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+                    font-size: 3.5rem;
+                    font-weight: 900; 
+                    letter-spacing: -3px; 
+                    margin-bottom: 30px;
+                    text-transform: uppercase;
+                }        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === ARTICLE HEADER === */
+        .article-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+        .article-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+            color: #d93025; /* Une touche de rouge pour l'urgence de la conservation */
+        }
+        .article-title {
+            font-family: var(--font-serif);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .article-meta {
+            font-size: 1.1rem;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* === ARTICLE CONTENT === */
+        .hero-image {
+            width: 100%;
+            height: 60vh;
+            margin-bottom: 60px;
+            background-color: #eee;
+        }
+        .article-body {
+            max-width: 700px; /* Colonne étroite éditoriale */
+            margin: 0 auto 100px;
+            font-size: 1.15rem;
+            color: #222;
+        }
+        .article-body p {
+            margin-bottom: 30px;
+        }
+        .article-body h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin: 50px 0 25px;
+            font-weight: 400;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+        
+        /* Citation style éditorial / Magazine */
+        blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.3;
+            text-align: center;
+            margin: 60px -100px; /* Dépasse sur les côtés */
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .article-body img {
+            margin: 50px -100px; /* Dépasse du texte */
+            width: calc(100% + 200px);
+            max-width: none;
+        }
+        .caption {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            text-align: right;
+            margin-top: -40px;
+            margin-bottom: 50px;
+        }
+
+        /* Encart Action / Soutien */
+        .action-box {
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            padding: 40px;
+            text-align: center;
+            margin: 60px 0;
+        }
+        .action-box h3 {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-weight: 400;
+        }
+        .action-box p {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            color: #ddd;
+        }
+        .action-btn {
+            display: inline-block;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 12px 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+        .action-btn:hover {
+            opacity: 0.8;
+            background-color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .article-title { font-size: 3rem; }
+            blockquote { margin: 40px 0; font-size: 1.8rem; }
+            .article-body img { margin: 40px 0; width: 100%; }
+            .article-body { padding: 0 20px; }
+            .action-box { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <article>
+            <div class="article-header">
+                <span class="article-tag">Urgence Océan</span>
+                <h1 class="article-title">L'Équilibre Rompu</h1>
+                <p class="article-meta">
+                    Plus de 100 millions de requins sont tués chaque année. Sans l'intervention humaine pour freiner cette hécatombe, c're tout l'écosystème marin qui menace de s'effondrer.
+                </p>
+            </div>
+
+            <img src="https://www.c6bo-plongee.fr/wp-content/uploads/2024/10/1_gerald-schombs-titrLVi32F8-unsplash.jpg" alt="Plongeur observant un requin dans un récif" class="hero-image">
+
+            <div class="article-body">
+                <p>Depuis plus de 400 millions d'années, les requins ont survécu à cinq extinctions massives. Ils ont navigué à travers les océans bien avant que les dinosaures ne marchent sur la Terre, et bien avant que les arbres ne développent des feuilles. Pourtant, en moins de cinquante ans, l'humanité a réussi à décimer leurs populations mondiales de plus de 70%.</p>
+
+                <h2>Le Fléau du Finning et de la Surpêche</h2>
+                <p>La menace la plus directe et la plus brutale qui pèse sur les requins est la pratique du <em>finning</em> (la pêche aux ailerons). Poussée par la demande asiatique pour la soupe d'ailerons de requin — un plat traditionnellement associé au statut social et à la richesse — cette pratique consiste à capturer le requin, lui trancher les nageoires à vif, puis rejeter l'animal mutilé à la mer où il agonise par asphyxie ou perte de sang.</p>
+                
+                <p>À cela s'ajoute la <strong>prise accessoire</strong> (bycatch). Des millions de requins sont pris chaque année au piège par accident dans les immenses filets dérivants ou sur les palangres géantes destinées à capturer le thon et l'espadon.</p>
+
+                <blockquote>
+                    "Un océan sans requins n'est pas un océan plus sûr. C'est un écosystème en phase terminale."
+                </blockquote>
+
+                <h2>L'Effet Domino : La Cascade Trophique</h2>
+                <p>En tant que prédateurs apex (au sommet de la chaîne alimentaire), les requins jouent le rôle d'architectes des océans. Ils régulent les populations d'espèces situées en dessous d'eux. Leur disparition déclenche ce que les biologistes appellent une <em>cascade trophique</em>.</p>
+                <p>Par exemple, si les grands requins disparaissent d'un récif, la population de prédateurs intermédiaires (comme certains mérous ou raies) explose. Ces derniers vont alors surconsommer les poissons herbivores. Sans poissons herbivores pour brouter les algues, le corail étouffe, meurt, et c'est tout le récif qui se transforme en désert marin. Sauver les requins, c'est littéralement sauver l'oxygène que nous respirons (l'océan produisant plus de 50% de l'oxygène terrestre).</p>
+
+                <img src="https://www.actu-environnement.com/images/illustrations/news/38297_large.jpg" alt="Coraux sains dans un océan préservé">
+                <div class="caption">Récif corallien protégé - Photo : Blue Ocean Foundation</div>
+
+                <h2>Des Sanctuaires pour l'Avenir</h2>
+                <p>L'espoir n'est pas perdu. À travers le monde, la prise de conscience s'accélère. Des pays comme les Bahamas, les Palaos, la Polynésie française ou encore les Maldives ont transformé leurs eaux territoriales en <strong>sanctuaires pour requins</strong>, interdisant totalement leur pêche commerciale.</p>
+                <p>Ces initiatives prouvent qu'un requin vivant rapporte bien plus qu'un requin mort. L'écotourisme lié à la plongée avec les requins génère des centaines de millions de dollars pour les économies locales, créant une incitation financière puissante pour leur préservation.</p>
+
+                <div class="action-box">
+                    <h3>Passez à l'Action</h3>
+                    <p>La protection des océans nous concerne tous. Vous pouvez faire la différence en soutenant les ONG qui luttent pour l'interdiction de la vente d'ailerons en Europe et dans le monde.</p>
+                    <a href="https://www.asso-ailerons.fr/agir-a-son-echelle/les-initiatives/petition-stop-finning/" class="action-btn">Soutenir l'association Ailerons</a>
+                </div>
+            </div>
+        </article>
+    </div>
+</body>
+</html>

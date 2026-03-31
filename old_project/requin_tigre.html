@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Requin Tigre | SQUALUS95</title>
+    <style>
+        /* === VARIABLES & BASE === */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --border-color: #000000;
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-color); color: var(--text-color); font-family: var(--font-sans); line-height: 1.6; }
+        a { color: inherit; text-decoration: none; transition: opacity 0.3s ease; }
+        a:hover { opacity: 0.6; }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+
+        /* HEADER */
+        header { text-align: center; padding: 50px 0 20px; }
+.logo {
+                    font-family: 'Druk Wide', 'Monument Extended', 'Integral CF', 'Arial Black', sans-serif;
+                    font-size: 3.5rem;
+                    font-weight: 900; 
+                    letter-spacing: -3px; 
+                    margin-bottom: 30px;
+                    text-transform: uppercase;
+                }        .nav-bar { border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 18px 0; margin-bottom: 60px; }
+        .nav-links { display: flex; justify-content: center; gap: 40px; list-style: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; }
+
+        /* === ARTICLE HEADER === */
+        .article-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 50px;
+        }
+        .article-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .article-title {
+            font-family: var(--font-serif);
+            font-size: 4.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+        .article-meta {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #555;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            display: inline-block;
+            padding: 15px 30px;
+        }
+
+        /* === ARTICLE CONTENT === */
+        .hero-image {
+            width: 100%;
+            height: 70vh;
+            margin-bottom: 60px;
+        }
+        .article-body {
+            max-width: 700px; /* Colonne étroite pour le style éditorial */
+            margin: 0 auto 100px;
+            font-size: 1.15rem;
+            color: #222;
+        }
+        .article-body p {
+            margin-bottom: 30px;
+        }
+        .article-body h2 {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            margin: 50px 0 25px;
+            font-weight: 400;
+        }
+        
+        /* Citation style éditorial / Magazine */
+        blockquote {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            line-height: 1.3;
+            text-align: center;
+            margin: 60px -100px; /* Dépasse sur les côtés */
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .article-body img {
+            margin: 50px -100px; /* Dépasse du texte pour créer du dynamisme */
+            width: calc(100% + 200px);
+            max-width: none;
+        }
+        .caption {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            text-align: right;
+            margin-top: -40px;
+            margin-bottom: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .article-title { font-size: 3rem; }
+            blockquote { margin: 40px 0; font-size: 1.8rem; }
+            .article-body img { margin: 40px 0; width: 100%; }
+            .article-body { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo"><a href="index.html">SQUALUS95</a></div>
+            <nav class="nav-bar">
+                <ul class="nav-links">
+                    <li><a href="especes.html">Espèces</a></li>
+                    <li><a href="biologie.html">Biologie</a></li>
+                    <li><a href="conservation.html">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <article>
+            <div class="article-header">
+                <span class="article-tag">Fiche Espèce • Carcharhiniformes</span>
+                <h1 class="article-title">Le Requin Tigre</h1>
+                <div class="article-meta">
+                    Par HAMSEK Fayçal | Temps de lecture : 7 min
+                </div>
+            </div>
+
+            <img src="https://cdn8.futura-sciences.com/a1920/images/requin-tigre.jpg" alt="Requin Tigre sous la surface" class="hero-image">
+
+            <div class="article-body">
+                <p>Le <strong>Galeocerdo cuvier</strong> est souvent qualifié de "poubelle des océans", un surnom peu flatteur qui masque son rôle écologiquement crucial de nettoyeur. Reconnaissable à sa tête massive et carrée et aux rayures sombres ornant ses flancs, c'est l'un des prédateurs les plus puissants et polyvalents des mers chaudes.</p>
+
+                <h2>Un régime alimentaire sans limites</h2>
+                <p>Si la plupart des requins ont des préférences alimentaires spécifiques, le requin tigre est réputé pour son opportunisme absolu. Son menu comprend des poissons, des raies, d'autres requins, des tortues marines, des oiseaux marins, et des dauphins. Sa mâchoire puissante est dotée de dents en forme de crête de coq, spécialement conçues pour cisailler, capables de briser la carapace d'une tortue marine sans effort.</p>
+
+                <blockquote>
+                    "Derrière ses rayures élégantes se cache un appétit sans fin, faisant de lui le régulateur ultime des écosystèmes récifaux."
+                </blockquote>
+
+                <p>Cette curiosité alimentaire l'amène parfois à avaler des objets insolites d'origine humaine (pneus, plaques d'immatriculation, caméras). Bien qu'il soit l'une des rares espèces impliquées dans des incidents avec les humains, ces événements restent extrêmement rares au vu du nombre de personnes fréquentant son habitat naturel.</p>
+
+                <img src="https://animauxmarins.fr/wp-content/uploads/2022/04/dent-de-requin-tigre.jpg" alt="Détail mâchoire requin">
+                <div class="caption">Photo : animauxmarins</div>
+
+                <h2>L'architecte de la prudence</h2>
+                <p>Des études récentes ont montré que la simple présence de requins tigres dans des herbiers marins (comme en Australie) modifie le comportement des dugongs et des tortues de mer, les empêchant de surpâturer certaines zones. Sans ces prédateurs pour les effrayer et les maintenir en mouvement, les prairies sous-marines seraient dévastées, entraînant l'effondrement de tout l'écosystème local. Le requin tigre est donc bien plus qu'un chasseur : cest le gardien de l'équilibre sous-marin.</p>
+            </div>
+        </article>
+    </div>
+</body>
+</html>
